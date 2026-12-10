@@ -1,5 +1,5 @@
 {
-  "$schema": "draft.json",
+  "$schema": "../schemas/draft.json",
   "hash_function": "SHA256",
   "hash_value": "00000000000000000000000000000000",
   "metadata": {
